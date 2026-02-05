@@ -1,0 +1,6 @@
+# Airflow Worker Requirements
+# Install with: pip install -r requirements.txt
+
+clickhouse-connect>=0.7.0
+kafka-python>=2.0.2
+python-dateutil>=2.8.2

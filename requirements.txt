@@ -1,0 +1,17 @@
+# Property Tax Pipeline Dependencies
+
+# ClickHouse
+clickhouse-connect>=0.7.0
+
+# Kafka (optional - for direct Kafka writes)
+kafka-python>=2.0.2
+
+# Airflow (installed in container, listed for reference)
+# apache-airflow>=2.8.0
+
+# Data processing
+python-dateutil>=2.8.2
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
